@@ -1,6 +1,6 @@
 # Source Code
 Contribution to the primary codebase doesn't have any special instructions.  
-The [user documentation](https://drazape.github.io/fish-subAbbr/ "The documentation for both the users and distributors") is available to learn how to make and contributing packages
+The [user documentation](https://drazape.github.io/fish-decorate/ "The documentation for both the users and distributors") is available to learn how to make and contributing packages
 
 # Git Branching
 The `develop` bookmark has the following uses:
@@ -20,7 +20,7 @@ We follow the [Google Documentation Style Guidelines](https://developers.google.
 We take some liberty to move away from the guidelines.  
 The following sections describe the major deviations we made.
 #### Curled Quotation
-In contrast to the straight quotation marks used in the Google Style (`"`), we instead use curly quotation marks (`“` & `”`) outside code-blocks.
+In contrast to the straight quotation marks used in the Google Style (`"`), we instead use curly quotation marks (`“` & ”`) outside code-blocks.
 #### Line Breaks
 The Google style prohibits the use of line breaks; consequently, starts of new lines is limited to a new paragraph.  
 In contrast, we extensively use line breaks to make it easier for readers to skip sentences.

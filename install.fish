@@ -17,7 +17,7 @@ if set --query --local -- remote
     end
 
     begin
-        set --local -- proj_name fish-format
+        set --local -- proj_name fish-decorate
         set --local -- repository_dir {$proj_name}-(random)
         git --filter=blob:none https://github.com/Drazape/{$proj_name}.git "$repository_dir" || return 2
         cd {$repository_dir}
@@ -25,18 +25,17 @@ if set --query --local -- remote
 end
 
 # Populate
-function install-components --description='Install a component of the program' --inherit-variable=root_dir
-    set --local -- source_dir {$argv[1]}
-    set --local -- vendor_dir {$argv[2]}
+function install-components --description='Install a component of the program' --argument-names source_dir vendor_dir --inherit-variable root_dir
     for source in "$root_dir"{$source_dir}/**.fish
-        set --local -- output_path {$source} # Same output path in case of no root directory
-        set --query --local -- root_dir && set --local -- output_path (string split --fields=2 --max=1 -- "$root_dir" {$source}) # Remove root directory from the output path
-        install -D --mode=644 -- {$source} "$out"/"$remote"share/fish/vendor_{$vendor_dir}.d/(
-            string split --fields=2 --max=1 -- {$source_dir} {$output_path}
-        )
+        set --local -- output_path (string replace -- "$root_dir$source_dir/" '' "$source")
+        if test "$source_dir" = functions
+            set -- output_path (string replace --all -- / _ "$output_path")
+            set -- output_path (string replace --regex -- '^help-text_' '_help-text_' "$output_path")
+        end
+        install -D --mode=644 -- "$source" "$out/$remote/share/fish/vendor_$vendor_dir.d/$output_path"
     end
 end
 
-install-components functions{,}
-install-components completions{,}
-install-components conf{.d,}
+install-components functions functions
+install-components completions completions
+install-components conf.d conf

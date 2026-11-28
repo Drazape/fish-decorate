@@ -20,7 +20,7 @@ Relation with other arguments
 :   All the other switches are ignored with this one
 
 Implementation
-:   It uses [*fish-helpText*](https://github.com/Drazape/fish-helpText "Fish library to generate formatted ANSI reference texts"){data-preview} for transpiling the input into ANSI
+:   It uses [*fish-decorate*](https://github.com/Drazape/fish-decorate "Fish library to format text and generate formatted ANSI reference texts"){data-preview} for transpiling the input into ANSI
 
 Use
 :   Doesn't do any operation. Only for recalling command usage

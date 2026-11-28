@@ -1,5 +1,5 @@
 {
-	description = "ANSI formatting for Fish";
+	description = "Fish plugin to intuitively showcase pretty text in output";
 
 	inputs = {
 		flake-parts = {
@@ -26,24 +26,23 @@
 				...
 			}: {
 				packages = let
-					pkgName = "fish-format";
+					pkgName = "fish-decorate";
 				in {
 					default = self'.packages.${pkgName};
-					${pkgName} =
-						pkgs.stdenvNoCC.mkDerivation {
-							name = pkgName;
-							inherit system;
+					${pkgName} = pkgs.stdenvNoCC.mkDerivation {
+						name = pkgName;
+						inherit system;
 
-							src = ./.;
-							installPhase = ''${pkgs.lib.getExe pkgs.fish} --no-config --private -- ${./install.fish} ${./.}'';
+						src = ./.;
+						installPhase = ''${pkgs.lib.getExe pkgs.fish} --no-config --private -- ${./install.fish} ${./.}'';
 
-							meta = {
-								description = "Fish plugin: intuitive ANSI formatter alternative to `set_color`";
-								homepage = "https://github.com/Drazape/fish-format";
-								license = lib.licenses.mit;
-								platforms = lib.platforms.linux;
-							};
+						meta = {
+							description = "Fish plugins: intuitive ANSI formatter and help reference text generator";
+							homepage = "https://github.com/Drazape/fish-decorate";
+							license = lib.licenses.mit;
+							platforms = lib.platforms.linux;
 						};
+					};
 				};
 			};
 		};
