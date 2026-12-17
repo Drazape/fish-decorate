@@ -1,5 +1,5 @@
 function _help-text_internal_linker --description='Linker for help-text itself' --argument-names={type,name}
-    set --local -- baseURL https://Drazape.github.io/fish-decorate
+    set --local -- baseURL https://Drazape.github.io/fish-decorate/help-text
     if test (count {$argv}) -eq 0
         echo -- {$baseURL}/
         return

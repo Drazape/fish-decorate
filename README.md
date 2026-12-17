@@ -4,10 +4,10 @@
 
 # `format`
 ## Reason
-I was tired of the [unintuitive, repetitive, vague, limited](https://drazape.github.io/fish-decorate/#set_color-drawbacks "documentation: Set Color drawbacks") `(set_color --<switches> color) text (set_color --reset)` syntax, and so was born a library to generate Fish help-texts: `help-text`.
+I was tired of the [unintuitive, repetitive, vague, limited](https://drazape.github.io/fish-decorate/format/#set_color-drawbacks "documentation: Set Color drawbacks") `(set_color --<switches> color) text (set_color --reset)` syntax, and so was born a library to generate Fish help-texts: `help-text`.
 While this covered the most common use case, `help-text` isn't the only format to create help texts, and help-texts is not the only place where ANSI formatting is used.  
 
-I soon realized the need of something universal — `format`. It can do everything `set_color` can (and [more](https://drazape.github.io/fish-decorate/Reference/Sub-Commands/Hyper-text/ "Documentation")), but much more intuitively[^edge-exception], in a way that feels natural.  
+I soon realized the need of something universal — `format`. It can do everything `set_color` can (and [more](https://drazape.github.io/fish-decorate/format/Reference/Sub-Commands/Hyper-text/ "Documentation")), but much more intuitively[^edge-exception], in a way that feels natural.  
 
 ## Differences
 - **No repetition**: You don't have to call 3 commands or perform command substitutions just to be able to format something — that too in a ugly way. No echo calls, no color resets, it's all built-in.
