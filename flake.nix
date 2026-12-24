@@ -36,12 +36,21 @@
 						src = ./.;
 						installPhase = ''${pkgs.lib.getExe pkgs.fish} --no-config --private -- ${./install.fish} ${./.}'';
 
-						meta = {
-							description = "Fish plugins: intuitive ANSI formatter and help reference text generator";
-							homepage = "https://github.com/Drazape/fish-decorate";
-							license = lib.licenses.mit;
-							platforms = lib.platforms.linux;
-						};
+						meta =
+							lib.fixedPoints.fix (self: {
+								description = "Fish plugins: intuitive ANSI formatter and help reference text generator";
+								longDescription = ''
+									Fish library for formatting text in the terminal, providing two complementary plugins:
+									- `format`: intuitively format ANSI escape sequences.
+									- `help-text`: generate formatted console help reference texts.
+								'';
+								branch = "main";
+								homepage = "https://github.com/Drazape/fish-decorate";
+								changelog = self.homepage + "/releases";
+								license = lib.licenses.mit;
+								sourceProvenance = [lib.sourceTypes.fromSource];
+								platforms = lib.platforms.linux;
+							});
 					};
 				};
 			};
