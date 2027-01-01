@@ -40,10 +40,10 @@
 							lib.fixedPoints.fix (self: {
 								description = "Fish plugins: intuitive ANSI formatter and help reference text generator";
 								longDescription = ''
-									Fish library for formatting text in the terminal, providing two complementary plugins:
-									- `format`: intuitively format ANSI escape sequences.
-									- `help-text`: generate formatted console help reference texts.
-								'';
+                                    Fish library for formatting text in the terminal, providing two complementary plugins:
+                                    - `format`: intuitively format ANSI escape sequences.
+                                    - `help-text`: generate formatted console help reference texts.
+                                '';
 								branch = "main";
 								homepage = "https://github.com/Drazape/fish-decorate";
 								changelog = self.homepage + "/releases";
