@@ -1,3 +1,22 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [`format`](#format)
+  - [Reason](#reason)
+  - [Differences](#differences)
+- [`help-text`](#help-text)
+  - [Description](#description)
+  - [Demonstration](#demonstration)
+    - [help-text (self)](#help-text-self)
+    - [fish-subAbbr](#fish-subabbr)
+- [Links](#links)
+- [Installation](#installation)
+  - [User](#user)
+  - [System](#system)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 [Fish](https://fishshell.com/ "smart & user-friendly commandline shell") library that prettifies text in the terminal, providing two complementary plugins:
 - **`format`**: intuitively format [ANSI](https://gist.github.com/fnky/458719343aabd01cfb17a3a4f7296797 "formatting escape sequences for console output") escape sequences
 - **`help-text`**: generate modern, formatted console help reference texts
