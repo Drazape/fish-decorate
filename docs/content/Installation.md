@@ -46,14 +46,18 @@ Use a package manager previously installed in your system to manage the installa
 	};
 }
 ```
-```nix {hl_lines="5" title="Module with the Fish configuration"}
+```nix {hl_lines="6" title="Module with the Fish configuration"}
 { inputs, pkgs, …, ... }: {
 	…
+	nixpkgs.overlays = [
+		inputs.fish-decorate.overlays.default
+	];
+
 	environment.systemPackages = [
 		…
-		inputs.fish-decorate.packages."${pkgs.stdenv.hostPlatform.system}".default
+		pkgs.fish-decorate
 		…
-	]
+	];
 	…
 };
 ```
