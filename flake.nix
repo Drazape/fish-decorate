@@ -31,7 +31,6 @@
 			];
 			perSystem = {
 				config,
-				self',
 				pkgs,
 				system,
 				lib,
@@ -56,8 +55,8 @@
 				packages = let
 					pkgName = "fish-decorate";
 				in {
-					default = self'.packages.${pkgName};
-					${pkgName} =
+					${pkgName} = config.packages.default;
+					default =
 						pkgs.stdenvNoCC.mkDerivation {
 							name = pkgName;
 							inherit system;
