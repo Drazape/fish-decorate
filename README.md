@@ -2,6 +2,25 @@
 - **`format`**: intuitively format [ANSI](https://gist.github.com/fnky/458719343aabd01cfb17a3a4f7296797 "formatting escape sequences for console output") escape sequences
 - **`help-text`**: generate modern, formatted console help reference texts
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [`format`](#format)
+  - [Reason](#reason)
+  - [Differences](#differences)
+- [`help-text`](#help-text)
+  - [Description](#description)
+  - [Demonstration](#demonstration)
+    - [help-text (self)](#help-text-self)
+    - [fish-subAbbr](#fish-subabbr)
+- [Links](#links)
+- [Installation](#installation)
+  - [User](#user)
+  - [System](#system)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # `format`
 ## Reason
 I was tired of the [unintuitive, repetitive, vague, limited](https://drazape.github.io/fish-decorate/format/#set_color-drawbacks "documentation: Set Color drawbacks") `(set_color --<switches> color) text (set_color --reset)` syntax, and so was born a library to generate Fish help-texts: `help-text`.
